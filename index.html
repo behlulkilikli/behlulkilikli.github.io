@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Behlül Kılıklı</title>
-<meta name="description" content="Behlül Kılıklı. Creative Director, Cinematographer, Brand Architect. İyi fikirleri doğru ışık altında görünür kılar.">
+<meta name="description" content="Behlül Kılıklı. Creative Director, Cinematographer, Brand Architect. İyi fikirlere ışık tutar.">
 <meta name="theme-color" content="#030d33">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Behlül Kılıklı">
-<meta property="og:description" content="İyi fikirleri doğru ışık altında görünür kılarım.">
+<meta property="og:description" content="İyi fikirlere ışık tutarım.">
 <meta property="og:url" content="https://behlulkilikli.github.io/">
 <meta property="og:image" content="https://behlulkilikli.github.io/g/paylas.jpg">
 <link rel="canonical" href="https://behlulkilikli.github.io/">
@@ -37,7 +37,7 @@ canvas{width:100%;height:100%;pointer-events:none}
 .lumos .isik{animation:yan .7s linear}
 @keyframes yan{0%{opacity:0}9%{opacity:.75}17%{opacity:.2}30%{opacity:.3}38%{opacity:.9}48%{opacity:.66}100%{opacity:1}}
 #fener{position:absolute;left:var(--bx);top:var(--by);width:var(--bw);height:var(--bh);translate:-50% -50%;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:var(--isik)}
-#fener span{position:absolute;left:50%;top:138%;translate:-50% 0;font-size:20px;opacity:0;transition:opacity .5s;text-shadow:0 1px 6px #00021f}
+#fener span{position:absolute;left:50%;top:138%;translate:-50% 0;font-size:clamp(.9375rem,.88rem + .25vw,1.125rem);opacity:0;transition:opacity .5s;text-shadow:0 1px 6px #00021f}
 #fener:is(:hover,:focus-visible) span,.ipucu #fener span,.nox #fener span{opacity:1}
 .nox #fener .n,html:not(.nox) #fener .l{display:none}
 :focus-visible{outline:2px solid var(--isik);outline-offset:4px;border-radius:4px}
@@ -46,26 +46,26 @@ canvas{width:100%;height:100%;pointer-events:none}
 .ag path{fill:none;stroke:var(--isik);stroke-width:1.1;stroke-opacity:.5;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.5s cubic-bezier(.3,.1,.2,1)}
 .bagli .ag path{stroke-dashoffset:0}
 nav{pointer-events:none}
-nav a{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;color:var(--isik);text-decoration:none;pointer-events:auto;font-size:21px;line-height:1;border-radius:50%}
-nav svg{position:absolute;inset:0;margin:auto;width:20px;height:23px;fill:#dbe6ff;scale:.34;overflow:visible;transition:scale .7s cubic-bezier(.16,1,.3,1),fill .3s}
+nav a{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;color:var(--isik);text-decoration:none;pointer-events:auto;font-size:clamp(.9375rem,.88rem + .25vw,1.125rem);line-height:1;border-radius:50%}
+nav svg{position:absolute;inset:0;margin:auto;width:clamp(14px,12px + .5vw,19px);aspect-ratio:50/57;fill:#dbe6ff;scale:.34;overflow:visible;transition:scale .7s cubic-bezier(.16,1,.3,1),fill .3s}
 nav .yandi svg{scale:1;fill:var(--isik);filter:drop-shadow(0 1px 5px #ffd55999)}
 nav a:is(:hover,:focus-visible) svg{scale:1.5}
-nav span{position:absolute;white-space:nowrap;opacity:.0;transition:opacity .8s .1s;text-shadow:0 1px 8px #00021f,0 0 2px #00021f;padding:8px 0}
+nav span{position:absolute;white-space:nowrap;opacity:.0;transition:opacity .8s .1s;color:#f6e7bd;text-shadow:0 1px 6px #00021f;padding:8px 0}
 nav .yandi span,nav a:focus-visible span{opacity:1}
-nav .r span{left:42px;top:50%;translate:0 -50%}
-nav .l span{right:42px;top:50%;translate:0 -50%}
-nav .d span{left:50%;top:36px;translate:-50% 0}
-nav .t span{left:50%;bottom:34px;translate:-50% 0}
+nav .r span{left:38px;top:50%;translate:0 -50%}
+nav .l span{right:38px;top:50%;translate:0 -50%}
+nav .d span{left:50%;top:31px;translate:-50% 0}
+nav .t span{left:50%;bottom:30px;translate:-50% 0}
 .ad{inset:auto;left:max(env(safe-area-inset-left),clamp(24px,5vw,88px));top:calc(env(safe-area-inset-top) + clamp(28px,8vh,84px));pointer-events:none}
-h1{white-space:nowrap;font-weight:400;font-size:clamp(2.6rem,1.6rem + 2.9vw,4.9rem);line-height:1;letter-spacing:-.01em}
-.ad p{font-size:clamp(1.3rem,1.1rem + .42vw,1.6rem);line-height:1.3;color:#b9c9ee;margin-top:.75em}
+h1{white-space:nowrap;font-weight:400;font-size:clamp(2rem,1.35rem + 2.5vw,4.2rem);line-height:1;letter-spacing:-.01em}
+.ad p{font-size:clamp(1.0625rem,.96rem + .34vw,1.375rem);line-height:1.3;color:#b9c9ee;margin-top:.75em}
 .ad p+p{color:#fff;margin-top:.45em}
 .ad i{font-style:normal;padding:0 .3em}
 @media (max-aspect-ratio:9/10){.ad p{text-wrap:balance}.ad span{display:block}.ad i{display:none}}
 @media (max-width:1180px) and (min-height:501px),(max-width:760px){.ad span{display:block}.ad i{display:none}}
-@media (max-height:500px){.ad{top:22px}.ad h1{font-size:2.1rem}.ad p{font-size:1.02rem;margin-top:.5em}.ad p+p{display:none}nav a{font-size:17px}nav .d span{left:32px;top:27px;translate:0}nav .t span{left:auto;right:42px;bottom:auto;top:50%;translate:0 -50%}}
+@media (max-height:500px){.ad{top:22px}h1{font-size:1.85rem}.ad p{font-size:1rem;margin-top:.5em}.ad p+p{display:none}nav a{font-size:15px}nav .d span{left:32px;top:27px;translate:0}nav .t span{left:auto;right:42px;bottom:auto;top:50%;translate:0 -50%}}
 @media (max-height:740px) and (max-aspect-ratio:9/10){.ad{top:24px}.ad p+p{margin-top:.3em}}
-@media (max-height:640px) and (max-aspect-ratio:9/10){.ad{top:18px}h1{font-size:2.2rem}.ad p{font-size:1.08rem;margin-top:.5em}nav a{font-size:19px}nav a:first-child span{translate:0 -92%}nav .t span{bottom:29px}}
+@media (max-height:640px) and (max-aspect-ratio:9/10){.ad{top:18px}h1{font-size:1.9rem}.ad p{font-size:1rem;margin-top:.5em}nav a:first-child span{translate:0 -92%}nav .t span{bottom:29px}}
 @media (prefers-reduced-motion:no-preference){
 .ad>*{animation:gel 1.6s cubic-bezier(.16,1,.3,1) both}
 .ad p{animation-delay:.25s}.ad p+p{animation-delay:.45s}
@@ -85,7 +85,7 @@ h1{white-space:nowrap;font-weight:400;font-size:clamp(2.6rem,1.6rem + 2.9vw,4.9r
 <svg class="ag" aria-hidden="true"></svg>
 <canvas id="kivilcim" aria-hidden="true"></canvas>
 <nav aria-label="Bağlantılar"><a class="r" href="https://www.instagram.com/behlulkilikli/" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>Instagram</span></a><a class="d" href="https://www.linkedin.com/in/behl%C3%BCl-k%C4%B1l%C4%B1kl%C4%B1-7a967a147" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>LinkedIn</span></a><a class="r" href="https://www.facebook.com/profile.php?id=61557624627048" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>Facebook</span></a><a class="l" href="https://www.threads.com/@behlulkilikli" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>Threads</span></a><a class="l" href="https://github.com/behlulkilikli" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>GitHub</span></a><a class="t" href="mailto:studio.behlul@gmail.com" rel="me noopener"><svg viewBox="394 479 50 57" aria-hidden="true"><path d="M414.3 535.2C414.3 527.6 415.3 519.8 410.8 513.1C407 507.5 400.7 504.9 394.4 503.1C412.6 502.9 419.7 496.7 423.4 479.8C423.7 487.3 422 494.8 426.4 501.1C430.3 506.8 437 509.1 443.4 511.4C435.5 511.2 428.3 511.5 422.5 516.6C417.7 521.7 415.9 528.5 414.3 535.2"/></svg><span>E-posta</span></a></nav>
-<header class="ad"><h1>Behlül Kılıklı</h1><p><span>Creative Director</span><i>·</i><span>Cinematographer</span><i>·</i><span>Brand Architect</span></p><p>İyi fikirleri doğru ışık altında görünür kılarım.</p></header>
+<header class="ad"><h1>Behlül Kılıklı</h1><p><span>Creative Director</span><i>·</i><span>Cinematographer</span><i>·</i><span>Brand Architect</span></p><p>İyi fikirlere ışık tutarım.</p></header>
 <div class="kat" style="z-index:1"><button id="fener" type="button" aria-label="Feneri söndür" style="pointer-events:auto"><span class="n" aria-hidden="true">Nox</span><span class="l" aria-hidden="true">Lumos</span></button></div>
 </main>
 <script>
